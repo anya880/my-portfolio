@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 10%;
+background:#020617;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:100;
+}
+
+.logo{
+font-size:26px;
+font-weight:700;
+color:#38bdf8;
+text-decoration:none;
+}
+
+nav a{
+margin-left:30px;
+color:white;
+text-decoration:none;
+font-size:18px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HOME */
+
+.home{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:100px 10%;
+}
+
+.home-img img{
+width:320px;
+border-radius:50%;
+border:5px solid #38bdf8;
+box-shadow:0 0 25px #38bdf8;
+}
+
+.home-content{
+max-width:600px;
+}
+
+.home-content h1{
+font-size:50px;
+}
+
+.home-content span{
+color:#38bdf8;
+}
+
+.typing-text span::after{
+content:"Web Developer";
+animation:typing 5s infinite;
+}
+
+@keyframes typing{
+0%{content:"Web Developer";}
+50%{content:"Designer";}
+100%{content:"Programmer";}
+}
+
+.social-icon a{
+display:inline-block;
+width:45px;
+height:45px;
+border:2px solid #38bdf8;
+border-radius:50%;
+text-align:center;
+line-height:45px;
+margin-right:10px;
+color:#38bdf8;
+transition:.3s;
+}
+
+.social-icon a:hover{
+background:#38bdf8;
+color:#020617;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:#38bdf8;
+color:#020617;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* SKILLS */
+
+.skills{
+padding:80px 10%;
+}
+
+.skill-bar{
+margin-bottom:20px;
+}
+
+.bar{
+height:10px;
+background:#1e293b;
+border-radius:10px;
+}
+
+.progress{
+height:10px;
+background:#38bdf8;
+border-radius:10px;
+}
+
+.html{width:90%;}
+.css{width:85%;}
+.js{width:70%;}
+.python{width:75%;}
+
+/* EDUCATION */
+
+.education{
+padding:80px 10%;
+}
+
+.edu-box{
+background:#020617;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+}
+
+/* ABOUT */
+
+.about{
+padding:80px 10%;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px 10%;
+text-align:center;
+}
+
+.contact form{
+max-width:500px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+background:#1e293b;
+color:white;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.home{
+flex-direction:column;
+text-align:center;
+}
+
+.home-img img{
+width:250px;
+margin-bottom:30px;
+}
+}
+
